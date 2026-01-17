@@ -1,0 +1,7 @@
+streamlit
+faiss-cpu
+numpy
+pandas
+pypdf
+google-generativeai
+openpyxl
